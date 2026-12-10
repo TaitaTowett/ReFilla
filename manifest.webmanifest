@@ -1,0 +1,24 @@
+{
+  "id": "./",
+  "name": "ReFilla — Gas delivery nearby",
+  "short_name": "ReFilla",
+  "description": "Compare nearby LPG refill prices and request home delivery.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4efdf",
+  "theme_color": "#f4efdf",
+  "icons": [
+    {
+      "src": "assets/refilla-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    { "name": "Find gas", "url": "#suppliers" },
+    { "name": "Track order", "url": "#track" }
+  ]
+}
