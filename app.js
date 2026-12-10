@@ -1,9 +1,9 @@
 'use strict';
 
 const suppliers = [
-  { id: 'sunrise', name: 'Sunrise Gas & Home', initials: 'SG', area: 'Kilimani, Nairobi', distance: 1.2, brands: ['Ola', 'Total', 'Progas', 'K-gas'], products: [{ brand: 'Ola', size: 13, price: 2850 }, { brand: 'Total', size: 13, price: 3100 }, { brand: 'Progas', size: 25, price: 5700 }] },
-  { id: 'mwangigas', name: 'Mwangi Gas Point', initials: 'MG', area: 'Lavington, Nairobi', distance: 2.4, brands: ['Mpishi', 'Afr Gas', 'O-lake'], products: [{ brand: 'Mpishi', size: 13, price: 2700 }, { brand: 'Afr Gas', size: 13, price: 2950 }, { brand: 'O-lake', size: 25, price: 5400 }] },
-  { id: 'quickflame', name: 'QuickFlame Supplies', initials: 'QF', area: 'Kileleshwa, Nairobi', distance: 3.1, brands: ['Top Gas', 'K-gas', 'Ola'], products: [{ brand: 'Top Gas', size: 13, price: 2800 }, { brand: 'K-gas', size: 13, price: 2900 }, { brand: 'Ola', size: 25, price: 5600 }] }
+  { id: 'sunrise', name: 'Sunrise Gas & Home', initials: 'SG', area: 'Kilimani, Nairobi', distance: 1.2, brands: ['Ola', 'Total', 'Progas', 'K-gas'], products: [{ brand: 'Ola', size: 6, price: 1450 }, { brand: 'Ola', size: 13, price: 2850 }, { brand: 'Total', size: 13, price: 3100 }, { brand: 'Progas', size: 25, price: 5700 }] },
+  { id: 'mwangigas', name: 'Mwangi Gas Point', initials: 'MG', area: 'Lavington, Nairobi', distance: 2.4, brands: ['Mpishi', 'Afr Gas', 'O-lake'], products: [{ brand: 'Mpishi', size: 6, price: 1350 }, { brand: 'Mpishi', size: 13, price: 2700 }, { brand: 'Afr Gas', size: 13, price: 2950 }, { brand: 'O-lake', size: 25, price: 5400 }] },
+  { id: 'quickflame', name: 'QuickFlame Supplies', initials: 'QF', area: 'Kileleshwa, Nairobi', distance: 3.1, brands: ['Top Gas', 'K-gas', 'Ola'], products: [{ brand: 'Top Gas', size: 6, price: 1400 }, { brand: 'Top Gas', size: 13, price: 2800 }, { brand: 'K-gas', size: 13, price: 2900 }, { brand: 'Ola', size: 25, price: 5600 }] }
 ];
 const $ = (selector, root = document) => root.querySelector(selector);
 const safeRead = (key, fallback) => { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } };

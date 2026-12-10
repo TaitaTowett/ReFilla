@@ -3,3 +3,55 @@
 @media(max-width:900px){.hero{padding-left:6%;padding-right:6%;gap:3%}.hero-art{height:420px}.section-pad{padding:75px 6%}.supplier-grid{gap:11px}.supplier-card{padding:17px 15px}.how-section{grid-template-columns:1fr;gap:30px}.steps{gap:15px}.partner-section{gap:6%}.subscription{align-items:flex-start;flex-direction:column}.site-footer{flex-wrap:wrap}.site-footer p{display:none}}
 @media(max-width:640px){.site-header{height:68px;padding:0 5%}.brand{font-size:22px}.brand img{width:36px;height:36px}.site-header nav{display:none;position:absolute;top:67px;left:0;right:0;background:var(--paper);padding:22px;flex-direction:column;gap:20px;border-bottom:1px solid var(--line)}.site-header nav.open{display:flex}.header-cta{margin-left:auto;margin-right:15px;padding:11px 12px;font-size:10px}.menu-button{display:block}.hero{display:flex;flex-direction:column;align-items:stretch;padding:58px 6% 42px;gap:30px}.hero h1{font-size:59px}.hero-art{height:365px}.gas-cylinder{height:285px;width:157px}.cylinder-body{width:140px}.cylinder-label{width:100px;height:90px}.art-sun{width:225px;height:225px;left:calc(50% - 112px)}.delivery-tag{right:4%;bottom:50px;padding:10px}.section-pad{padding:65px 6%}.section-top{align-items:start;gap:25px;flex-direction:column}.section-pad h2{font-size:48px}.filter-wrap{width:100%}.results-meta{margin-top:30px;font-size:8px}.supplier-grid{grid-template-columns:1fr;gap:13px}.supplier-card{padding:20px}.how-heading h2{font-size:53px}.steps{grid-template-columns:1fr;gap:24px}.steps article{padding-left:15px}.step-icon{margin:12px 0}.track-section{grid-template-columns:1fr;gap:25px}.track-section h2{font-size:48px}.track-form{padding:20px}.track-input-row{flex-direction:column}.track-input-row .button{width:100%}.partner-section{grid-template-columns:1fr;gap:35px}.partner-art{height:300px}.partner-copy h2{font-size:48px}.subscription{flex-direction:row;align-items:center}.subscription .button{white-space:normal}.site-footer{padding:28px 6%;display:grid;grid-template-columns:1fr 1fr;gap:14px}.site-footer>a:not(.brand){font-size:10px}.copyright{text-align:right}.order-dialog{padding:30px 24px}.order-dialog h2{font-size:36px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Soft glass panels keep the original paper-and-flame palette while giving the app a lighter Android feel. */
+:root{--glass:rgba(255,255,255,.58);--glass-edge:rgba(255,255,255,.78);--glass-shadow:0 14px 38px rgba(57,68,48,.09)}
+.site-header{background:rgba(250,247,237,.72);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.hero-art{border-radius:28px;box-shadow:var(--glass-shadow)}
+.location-form,.supplier-card,.track-form,.order-dialog{background:var(--glass);border:1px solid var(--glass-edge);border-radius:18px;box-shadow:var(--glass-shadow);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.location-form{padding:7px 7px 7px 16px}
+.location-form input,.order-dialog form input,.order-dialog form select,.track-input-row input{background:rgba(255,255,255,.47);border-color:rgba(94,102,77,.18);border-radius:12px}
+.location-form .button,.button,.card-order{border-radius:13px}
+.supplier-card{border-radius:20px}
+.card-order{border-radius:12px}
+.delivery-tag{background:rgba(255,255,255,.68);border:1px solid #ffffffc9;border-radius:16px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.track-form{border-radius:20px}
+.order-dialog{border-radius:24px}
+.mobile-nav{display:none}
+@media(max-width:640px){
+  body{background:radial-gradient(ellipse at 92% 7%,rgba(223,171,98,.22),transparent 29rem),linear-gradient(180deg,#f5f1e6,#eeefe2 68%,#f5f1e6)}
+  .site-header{height:66px;padding:0 6%;background:rgba(250,247,237,.72);border-bottom:1px solid #ffffff90;position:sticky;top:0;backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px)}
+  .header-cta,.menu-button{display:none}
+  .hero{min-height:unset;padding:34px 6% 28px;gap:23px}
+  .hero h1{font-size:49px;line-height:1.02;margin:4px 0 8px}
+  .intro{font-size:14px;line-height:1.5;margin-bottom:17px;max-width:290px}
+  .location-form{border-radius:16px;padding:6px 6px 6px 13px;gap:7px}
+  .location-form input{font-size:12px}
+  .location-form .button{padding:13px 14px;font-size:11px}
+  .text-button{padding:12px 4px}
+  .hero-art{height:278px;border-radius:24px}
+  .art-sun{width:190px;height:190px;left:calc(50% - 95px);top:20px}
+  .gas-cylinder{height:230px;width:128px;bottom:17px}
+  .cylinder-neck{height:22px;width:42px}.cylinder-top{height:13px;width:69px}.cylinder-body{width:120px}.cylinder-label{width:88px;height:76px}.cylinder-label img{width:26px;height:26px}.cylinder-label b{font-size:15px}.cylinder-label small{font-size:5px}.cylinder-foot{width:110px;height:10px}
+  .art-stamp{top:24px;left:7%;transform:scale(.8) rotate(-12deg)}
+  .delivery-tag{right:4%;bottom:35px;padding:9px 11px;gap:8px}
+  .delivery-tag>span{width:26px;height:26px}.delivery-tag b{font-size:10px}.delivery-tag small{font-size:8px}
+  .art-caption{font-size:7px;left:12px;bottom:12px}
+  .ticker{height:42px}.ticker-track{gap:22px}.ticker-track span{font-size:9px}
+  .section-pad{padding:52px 6%}
+  .section-pad h2{font-size:42px}
+  .results-meta{margin-top:24px}
+  .supplier-grid{gap:14px}
+  .supplier-card{padding:18px;border-radius:19px}
+  .how-section{background:rgba(224,226,209,.78)}
+  .track-form{padding:18px}
+  .track-input-row input,.track-input-row .button{min-height:48px}
+  .partner-art{border-radius:22px}
+  .partner-section{background:rgba(217,223,200,.76)}
+  .order-dialog{max-height:88dvh;overflow-y:auto}
+  .mobile-nav{position:fixed;z-index:10;display:grid;grid-template-columns:repeat(3,1fr);left:12px;right:12px;bottom:calc(9px + env(safe-area-inset-bottom));min-height:62px;padding:7px 8px;background:rgba(250,248,240,.76);border:1px solid rgba(255,255,255,.88);border-radius:20px;box-shadow:0 12px 34px rgba(43,51,36,.16);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px)}
+  .mobile-nav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;color:var(--muted);text-decoration:none;font-size:10px;font-weight:600;border-radius:14px;min-height:46px}
+  .mobile-nav a:active,.mobile-nav a:focus-visible{background:rgba(68,91,57,.1);color:var(--green)}
+  .mobile-nav a span{font-size:19px;line-height:1;color:var(--green)}
+  .site-footer{padding-bottom:calc(98px + env(safe-area-inset-bottom))}
+}

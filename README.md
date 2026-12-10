@@ -8,7 +8,7 @@ Repository: <https://github.com/TaitaTowett/ReFilla>
 
 ## Preview
 
-This is a responsive, static front-end prototype. It includes neighbourhood search, LPG brand filters, 13 kg and 25 kg listings, supplier profile drafts, sample customer orders, and local order-reference lookup. The starter supplier cards are illustrative sample data; confirm availability, prices and delivery terms with a supplier.
+This is a responsive, Android-friendly static front-end prototype. It includes neighbourhood search, LPG brand filters, 6 kg, 13 kg and 25 kg listings, supplier profile drafts, sample customer orders, and local order-reference lookup. The starter supplier cards are illustrative sample data; confirm availability, prices and delivery terms with a supplier.
 
 Order and supplier drafts are stored in the visitor's browser with `localStorage`. A draft or order created on one device is not sent to a supplier, shared across devices, or backed up. The tracking view reports only the state of this local preview; it is not live driver tracking.
 
